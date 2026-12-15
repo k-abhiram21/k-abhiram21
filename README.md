@@ -5,26 +5,30 @@ Linux, and LLM reliability.
 
 ## Experience
 
-**AI Research Intern · LLMLens Paradigm** — Feb 2026–present
+**AI Research Intern · LLMLens Paradigm** · Feb 2026–Dec 2026
 
-I study how well uncertainty signals reveal incorrect LLM answers.
-My work spans experiment design, evaluation software, analysis, and writing.
-I develop and evaluate routing between a base LLM and specialist adapters,
-including verification and fallback handling.
+I studied how language models could learn from recurring mistakes without
+retraining the base model. I built a router that decided when to keep the
+original answer and when to use a specialist LoRA adapter. On 98 held-out
+tasks, it corrected nine errors and introduced one.
+
+I also studied hallucination detection across four model families and five
+question-answering datasets. Uncertainty scores often missed errors when a
+model kept giving the same wrong answer.
 
 ## Work
 
-- [HeliVision](https://github.com/k-abhiram21/helivision) — A Raspberry Pi helmet
+- [HeliVision](https://github.com/k-abhiram21/helivision) is a Raspberry Pi helmet
   prototype that turns vehicle detections into visor cues and spoken alerts.
-- [StreamWatch](https://github.com/k-abhiram21/streamwatch) — A MongoDB workspace
-  connecting data exploration with application metrics and Grafana dashboards.
+- [StreamWatch](https://github.com/k-abhiram21/streamwatch) combines MongoDB
+  data exploration, application metrics, and Grafana dashboards in one workspace.
 
 ## Highlights
 
-- **Published patent application** — HeliVision, Indian application
-  **202541100066**; under examination.
-- **First author** — *Where Internal Signals Fail*, a research manuscript currently
-  with the editor at *Knowledge and Information Systems* (Springer).
+- **HeliVision** · Indian patent application **202541100066**, published on
+  28 November 2025.
+- **First author** of *Where Internal Signals Fail*, a manuscript on hallucination
+  detection submitted to *Knowledge and Information Systems* (Springer).
 
 ## Tools
 
